@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subject and object pronouns (A1) · The English Zone</title>
+<meta name="description" content="Learn subject pronouns (I, you, he…) and object pronouns (me, you, him…). Explanations in Spanish and self-correcting exercises. Level A1.">
+<style>
+  :root{
+    --ink:#1f2933; --muted:#52606d; --line:#d9e2ec; --bg:#f7f9fb; --card:#fff;
+    --brand:#1d4e89; --brand-soft:#e3edf8; --ed:#c2410c; --ed-soft:#fff1e8;
+    --ing:#047857; --ing-soft:#e6f6ef; --ok:#047857; --ko:#b91c1c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+  main{max-width:820px;margin:0 auto;padding:20px 16px 48px}
+  header.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;
+             border-bottom:2px solid var(--brand);padding-bottom:10px;margin-bottom:18px}
+  .brand{font-weight:700;color:var(--brand);letter-spacing:.3px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap}
+  .tag{font-size:13px;background:var(--brand-soft);color:var(--brand);border-radius:99px;padding:2px 10px;font-weight:600}
+  h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .1em}
+  .lead{color:var(--muted);margin:0 0 18px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+  h2{font-size:1.3rem;margin:0 0 10px;color:var(--brand)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:640px){.two{grid-template-columns:1fr} h1{font-size:1.6rem}}
+  .box{border-radius:12px;padding:14px}
+  .box.ed{background:var(--ed-soft);border-left:5px solid var(--ed)}
+  .box.ing{background:var(--ing-soft);border-left:5px solid var(--ing)}
+  .box h3{margin:0 0 6px;font-size:1.05rem}
+  .ed-t{color:var(--ed);font-weight:700} .ing-t{color:var(--ing);font-weight:700}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:.97rem}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  th{background:var(--bg);font-size:.85rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+  .tip{background:#fffbea;border:1px solid #f5d76e;border-radius:10px;padding:12px 14px;margin-top:12px}
+  .es{font-style:italic;color:var(--muted)}
+  figure{margin:0 0 6px}
+  figure svg{width:100%;height:auto;display:block;border-radius:12px;background:#eef4fb}
+  figcaption{font-size:.9rem;color:var(--muted);margin-top:6px;text-align:center}
+  ol.q{padding-left:1.3em;margin:0}
+  ol.q li{margin:0 0 14px}
+  .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .opts button{font:inherit;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);
+               background:#fff;cursor:pointer;min-height:40px}
+  .opts button:hover{border-color:var(--brand)}
+  .opts button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft)}
+  .opts button.right{border-color:var(--ok);background:var(--ing-soft)}
+  .opts button.wrong{border-color:var(--ko);background:#fdecec}
+  input.gap{font:inherit;width:9.5em;max-width:100%;padding:4px 8px;border:1.5px solid var(--line);border-radius:8px}
+  input.gap.right{border-color:var(--ok);background:var(--ing-soft)}
+  input.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .fb{display:block;font-size:.92rem;margin-top:4px}
+  .fb.right{color:var(--ok)} .fb.wrong{color:var(--ko)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--brand);color:#fff}
+  .btn.ghost{background:var(--brand-soft);color:var(--brand)}
+  .score{font-weight:700;margin-top:10px}
+  .hint{font-size:.9rem;color:var(--muted)}
+  footer{font-size:.85rem;color:var(--muted);text-align:center;margin-top:24px}
+  .next{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .next a{font-weight:600;color:var(--brand)}
+  .next a.btn{color:#fff;text-decoration:none}
+  .part{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+  .part span{background:var(--brand);color:#fff;font-weight:700;border-radius:10px;padding:6px 14px;letter-spacing:.5px}
+  .part p{margin:0;color:var(--muted)}
+  .icon{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:99px;width:36px;height:36px;
+        cursor:pointer;margin-left:6px;vertical-align:middle;line-height:1}
+  .icon:hover{border-color:var(--brand)}
+  .model{display:none;background:var(--brand-soft);border-radius:10px;padding:10px 12px;margin-top:8px}
+  .model.show{display:block}
+  .tf button{min-width:110px}
+  select.gap{font:inherit;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+  select.gap.right{border-color:var(--ok);background:var(--ing-soft)} select.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .text{line-height:2.3}
+  .key{display:none}
+  @media print{
+    body{background:#fff;font-size:12pt}
+    section{border:0;padding:0 0 10px;break-inside:avoid}
+    .actions,.fb,.hint.screen,header.top .tags{display:none}
+    .opts button{border:1px solid #999}
+    .key{display:block;break-before:page}
+  }
+
+  .part{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+  .part span{background:var(--brand);color:#fff;font-weight:700;border-radius:10px;padding:6px 14px;letter-spacing:.5px}
+  .part p{margin:0;color:var(--muted)}
+  .icon{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:99px;width:36px;height:36px;
+        cursor:pointer;margin-left:6px;vertical-align:middle;line-height:1}
+  .icon:hover{border-color:var(--brand)}
+  .model{display:none;background:var(--brand-soft);border-radius:10px;padding:10px 12px;margin-top:8px}
+  .model.show{display:block}
+  .tf button{min-width:110px}
+  select.gap{font:inherit;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+  select.gap.right{border-color:var(--ok);background:var(--ing-soft)} select.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .text{line-height:2.3}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .chips button{font:inherit;padding:4px 12px;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;min-height:38px}
+  .chips button:disabled{opacity:.35;cursor:default}
+  .built{min-height:42px;border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;margin-top:6px;background:#fff}
+  .built:empty::before{content:"Your sentence…";color:var(--muted)}
+  .built{margin-top:0}
+  .built.right{border-style:solid;border-color:var(--ok);background:var(--ing-soft)}
+  .built.wrong{border-style:solid;border-color:var(--ko);background:#fdecec}
+  .small{font-size:.9rem}
+  .box.neutral{background:var(--brand-soft);border-left:5px solid var(--brand)}
+  .hl{color:var(--brand);font-weight:700}
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+  <span class="brand">The English Zone</span>
+  <span class="tags"><span class="tag">Grammar</span><span class="tag">A1</span><span class="tag">28 min</span></span>
+</header>
+
+<h1>Subject and object pronouns: <i>I / me, he / him</i></h1>
+<p class="lead" lang="es">Aprende la diferencia entre los pronombres que hacen la acción (<b>I, he, they</b>) y los que la reciben (<b>me, him, them</b>).</p>
+
+<div class="part"><span>PART 1 · THEORY</span><p lang="es">Lee y entiende la regla</p></div>
+<!-- Hueco para la viñeta: <section><figure>…</figure></section> -->
+
+<section aria-labelledby="t1" lang="es">
+  <h2 id="t1">La idea clave</h2>
+  <div class="two">
+    <div class="box neutral">
+      <h3>Pronombre sujeto</h3>
+      <p>Va <b>delante del verbo</b>: es quien hace la acción.</p>
+      <p lang="en"><b>She</b> likes pizza.</p>
+    </div>
+    <div class="box neutral">
+      <h3>Pronombre objeto</h3>
+      <p>Va <b>después del verbo</b> o de una <b>preposición</b> (with, for, to…).</p>
+      <p lang="en">I like <b>her</b>. This is for <b>her</b>.</p>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th>Sujeto</th><th>Objeto</th><th>Ejemplo</th></tr></thead>
+    <tbody lang="en">
+      <tr><td>I</td><td>me</td><td>Call <b>me</b> later.</td></tr>
+      <tr><td>you</td><td>you</td><td>I love <b>you</b>.</td></tr>
+      <tr><td>he</td><td>him</td><td>I know <b>him</b>.</td></tr>
+      <tr><td>she</td><td>her</td><td>Ask <b>her</b>.</td></tr>
+      <tr><td>it</td><td>it</td><td>I like <b>it</b>.</td></tr>
+      <tr><td>we</td><td>us</td><td>Come with <b>us</b>.</td></tr>
+      <tr><td>they</td><td>them</td><td>I see <b>them</b> every day.</td></tr>
+    </tbody>
+  </table>
+  <div class="tip">
+    <b>Errores típicos de hispanohablantes</b><br>
+    En español podemos quitar el sujeto («Es simpática»). En inglés, <b>nunca</b>: ✗ <span lang="en"><s>Is very nice.</s></span> → ✓ <span lang="en"><b>She is very nice.</b></span><br>
+    El objeto va <b>después</b> del verbo, no delante: ✗ <span lang="en"><s>I her love.</s></span> → ✓ <span lang="en"><b>I love her.</b></span><br>
+    <span lang="en"><b>It</b></span> sirve para cosas y animales; <span lang="en"><b>they / them</b></span> para personas y cosas en plural.
+  </div>
+</section>
+
+
+<div class="part"><span>PART 2 · PRACTICE</span><p lang="es">Comprueba lo que has aprendido</p></div>
+
+<section aria-labelledby="e1">
+  <h2 id="e1">Exercise 1 · Choose the correct pronoun</h2>
+  <p class="hint screen" lang="es">Pulsa una opción en cada frase. Después, pulsa <b>Check answers</b>.</p>
+  <ol class="q" id="ex1"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check1">Check answers</button><button class="btn ghost" type="button" id="reset1">Try again</button></div><p class="score" id="score1" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e2">
+  <h2 id="e2">Exercise 2 · Replace the words in brackets with a pronoun</h2>
+  <p class="hint screen" lang="es">Escribe el pronombre que sustituye a las palabras entre paréntesis.</p>
+  <ol class="q" id="ex2"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check2">Check answers</button><button class="btn ghost" type="button" id="reset2">Try again</button><button class="btn ghost" type="button" onclick="window.print()">Print worksheet</button></div><p class="score" id="score2" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e3">
+  <h2 id="e3">Exercise 3 · Speak about you</h2>
+  <p class="hint" lang="es">Contesta en voz alta o con un compañero. Pulsa 🔊 para escuchar la pregunta y <b>?</b> para ver una posible respuesta.</p>
+  <ol class="q" id="ex3"></ol>
+  <span id="check3" hidden></span><span id="reset3" hidden></span><span id="score3" hidden></span>
+</section>
+
+<section class="key" aria-hidden="true">
+  <h2>Answer key</h2>
+  <div id="keys"></div>
+</section>
+
+<footer>The English Zone · Grammar · A1</footer>
+</main>
+
+<script>
+(function(){
+  var DATA = [{"type": "choose", "title": "Choose the correct pronoun", "items": [{"s": "My sister is a doctor. ___ works in a hospital.", "o": ["She", "Her", "Hers"], "a": 0, "e": "Before the verb → subject pronoun."}, {"s": "I like your parents. I often visit ___.", "o": ["they", "them", "their"], "a": 1, "e": "After the verb → object pronoun."}, {"s": "Where is Tom? I need to talk to ___.", "o": ["he", "him", "his"], "a": 1, "e": "After a preposition → object."}, {"s": "___ are going to the cinema. Do you want to come with us?", "o": ["We", "Us", "Our"], "a": 0, "e": "Before the verb → subject."}, {"s": "This phone is old. I don't like ___.", "o": ["it", "him", "them"], "a": 0, "e": "Things in singular → it."}, {"s": "Can you help ___? I can't open the door.", "o": ["I", "me", "my"], "a": 1, "e": "After the verb → object."}, {"s": "Lucy and I are friends. ___ live in the same street.", "o": ["We", "Us", "They"], "a": 0, "e": "Lucy and I = we."}, {"s": "Is this present for ___? Thank you, Grandma!", "o": ["I", "me", "mine"], "a": 1, "e": "After for → object."}, {"s": "Where are my glasses? I can't find ___.", "o": ["it", "they", "them"], "a": 2, "e": "Glasses are plural → them."}, {"s": "Ana is very funny. Everybody likes ___.", "o": ["she", "her", "hers"], "a": 1, "e": "After the verb → object."}]}, {"type": "gap", "title": "Replace the words in brackets with a pronoun", "hint": "Escribe el pronombre que sustituye a las palabras entre paréntesis.", "items": [{"b": "", "a": ["He"], "after": " plays football every day.", "v": "My brother", "e": "Subject → He."}, {"b": "I see ", "a": ["them"], "after": " at school.", "v": "my friends", "e": "Object, plural → them."}, {"b": "Give the book to ", "a": ["her"], "after": ", please.", "v": "Laura", "e": "After to → her."}, {"b": "", "a": ["They"], "after": " are on the table.", "v": "The keys", "e": "Subject, plural → They."}, {"b": "Can you call ", "a": ["us"], "after": " tomorrow?", "v": "my family and me", "e": "Object → us."}, {"b": "", "a": ["It"], "after": " is very expensive.", "v": "The car", "e": "Subject, thing → It."}, {"b": "I don't know ", "a": ["him"], "after": ".", "v": "your teacher, Mr Ruiz", "e": "Object → him."}, {"b": "", "a": ["We"], "after": " are in the same class.", "v": "Pedro and I", "e": "Subject → We."}, {"b": "Do you like ", "a": ["it"], "after": "?", "v": "my new jacket", "e": "Object, thing → it."}, {"b": "", "a": ["She"], "after": " is my best friend.", "v": "Marta", "e": "Subject → She."}]}, {"type": "speak", "title": "Speak about you", "items": [{"q": "Who is your favourite singer? Why do you like him or her?", "a": "My favourite singer is Rosalía. I like her because her songs are original."}, {"q": "Who do you go to school with?", "a": "I go with my neighbours, Raúl and Inés. We walk there together.", "t": "together = juntos"}, {"q": "Who helps you with your homework?", "a": "My mum helps me with maths. My dad helps me with English."}, {"q": "What do you do with your friends at the weekend?", "a": "I meet them in the park and we play basketball."}, {"q": "What is your favourite food? How often do you eat it?", "a": "My favourite food is paella. I eat it every Sunday."}]}];
+  function $(id){return document.getElementById(id);}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function norm(t){return String(t).toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();}
+  function setFb(el,ok,msg){el.className="fb "+(ok?"right":"wrong");el.textContent=(ok?"✓ ":"✗ ")+msg;}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function speak(text){
+    if(!("speechSynthesis" in window)){alert("Your browser cannot read text aloud.");return;}
+    speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang="en-GB";u.rate=0.9;
+    var vs=speechSynthesis.getVoices(),v=vs.filter(function(x){return /^en(-|_)GB/i.test(x.lang);})[0]||vs.filter(function(x){return /^en/i.test(x.lang);})[0];
+    if(v)u.voice=v;speechSynthesis.speak(u);
+  }
+  if("speechSynthesis" in window){speechSynthesis.getVoices();}
+  var keys=[];
+
+  DATA.forEach(function(ex,k){
+    var n=k+1, box=$("ex"+n), score=$("score"+n);
+    var check=$("check"+n), reset=$("reset"+n);
+
+    if(ex.type==="choose"||ex.type==="tf"){
+      var chosen=[];
+      ex.items.forEach(function(q,i){
+        var li=document.createElement("li");
+        var text=ex.type==="tf"?"<b>"+esc(q.s)+"</b>":esc(q.s).replace("___","<b>_____</b>");
+        var opts=ex.type==="tf"?["✓ Correct","✗ Wrong"]:q.o;
+        li.innerHTML=text+'<div class="opts'+(ex.type==="tf"?" tf":"")+'" role="group" aria-label="Options for sentence '+(i+1)+'"></div><span class="fb" aria-live="polite"></span>';
+        var ob=li.querySelector(".opts");
+        opts.forEach(function(lab,j){
+          var b=document.createElement("button");b.type="button";b.textContent=lab;b.setAttribute("aria-pressed","false");
+          b.onclick=function(){chosen[i]=j;ob.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");x.classList.remove("right","wrong");});b.setAttribute("aria-pressed","true");li.querySelector(".fb").textContent="";};
+          ob.appendChild(b);
+        });
+        box.appendChild(li);
+      });
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],btn=li.querySelectorAll(".opts button"),fb=li.querySelector(".fb");
+          btn.forEach(function(x){x.classList.remove("right","wrong");});
+          if(chosen[i]===undefined){setFb(fb,false,"Choose an answer.");return;}
+          var right=ex.type==="tf"?(q.ok?0:1):q.a;
+          var msg=ex.type==="tf"?(q.ok?"The sentence is correct.":"Correct version: "+q.fix):(chosen[i]===right?"Correct. ":"Answer: "+q.o[q.a]+". ")+(q.e||"");
+          if(chosen[i]===right){ok++;btn[chosen[i]].classList.add("right");setFb(fb,true,msg.replace(/^Correct\. /,""));}
+          else{btn[chosen[i]].classList.add("wrong");setFb(fb,false,msg);}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){chosen=[];box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");x.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+(ex.type==="tf"?(q.ok?"correct":"wrong → "+q.fix):q.o[q.a]);}).join(" · "));
+    }
+
+    else if(ex.type==="gap"){
+      ex.items.forEach(function(q,i){var li=document.createElement("li");
+        var w=Math.max(6,Math.max.apply(null,q.a.map(function(x){return x.length;}))*0.75+2);
+        li.innerHTML=esc(q.b)+'<input class="gap" style="width:'+w+'em" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Sentence '+(i+1)+'">'+(q.v?' <span class="hint">('+esc(q.v)+')</span>':'')+esc(q.after||"")+'<span class="fb" aria-live="polite"></span>';
+        box.appendChild(li);});
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],inp=li.querySelector("input"),fb=li.querySelector(".fb"),v=norm(inp.value);
+          inp.classList.remove("right","wrong");
+          if(!v){setFb(fb,false,"Write an answer.");return;}
+          if(q.a.map(norm).indexOf(v)>-1){ok++;inp.classList.add("right");setFb(fb,true,"Correct. "+(q.e||""));}
+          else{inp.classList.add("wrong");setFb(fb,false,"Answer: "+q.a[0]+". "+(q.e||""));}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){box.querySelectorAll("input").forEach(function(x){x.value="";x.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+q.a[0];}).join(" · "));
+    }
+
+    else if(ex.type==="order"){
+      var built=[];
+      ex.items.forEach(function(q,i){var li=document.createElement("li");built[i]=[];
+        li.innerHTML='<div class="built" aria-live="polite"></div><div class="chips"></div><div style="margin-top:6px"><button class="icon" style="width:auto;padding:0 12px;margin:0" type="button">Undo</button></div><span class="fb" aria-live="polite"></span>';
+        var chips=li.querySelector(".chips"),out=li.querySelector(".built");
+        var words=shuffle(q.w);
+        if(words.join(" ")===q.w.join(" "))words=shuffle(q.w);
+        words.forEach(function(wd){var b=document.createElement("button");b.type="button";b.textContent=wd;
+          b.onclick=function(){built[i].push(b);b.disabled=true;out.textContent=built[i].map(function(x){return x.textContent;}).join(" ");out.classList.remove("right","wrong");};
+          chips.appendChild(b);});
+        li.querySelector("div button.icon").onclick=function(){var b=built[i].pop();if(b)b.disabled=false;out.textContent=built[i].map(function(x){return x.textContent;}).join(" ");out.classList.remove("right","wrong");li.querySelector(".fb").textContent="";};
+        box.appendChild(li);});
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],out=li.querySelector(".built"),fb=li.querySelector(".fb");
+          var v=norm(built[i].map(function(x){return x.textContent;}).join(" "));
+          var answers=[q.w.join(" ")].concat(q.alt||[]).map(norm);
+          out.classList.remove("right","wrong");
+          if(!v){setFb(fb,false,"Build the sentence.");return;}
+          if(answers.indexOf(v)>-1){ok++;out.classList.add("right");setFb(fb,true,"Correct.");}
+          else{out.classList.add("wrong");setFb(fb,false,"Answer: "+q.w.join(" ")+(q.end||""));}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){ex.items.forEach(function(q,i){built[i]=[];});box.querySelectorAll(".chips button").forEach(function(b){b.disabled=false;});box.querySelectorAll(".built").forEach(function(o){o.textContent="";o.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+q.w.join(" ")+(q.end||"");}).join(" · "));
+    }
+
+    else if(ex.type==="speak"){
+      ex.items.forEach(function(q,i){var li=document.createElement("li"),id="m"+n+"_"+i;
+        li.innerHTML=esc(q.q)+' <button class="icon" type="button" data-say="q" aria-label="Listen to the question">🔊</button>'+
+          '<button class="icon" type="button" data-show aria-expanded="false" aria-controls="'+id+'" aria-label="Show a possible answer">?</button>'+
+          '<div class="model" id="'+id+'"><b>Possible answer:</b> '+esc(q.a)+' <button class="icon" type="button" data-say="a" aria-label="Listen to the possible answer">🔊</button>'+
+          (q.t?'<div class="hint" style="margin-top:6px"><b>Useful language:</b> '+esc(q.t)+'</div>':'')+'</div>';
+        li.querySelector('[data-say="q"]').onclick=function(){speak(q.q);};
+        li.querySelector('[data-say="a"]').onclick=function(){speak(q.a);};
+        var sb=li.querySelector("[data-show]");sb.onclick=function(){var open=$(id).classList.toggle("show");sb.setAttribute("aria-expanded",open);};
+        box.appendChild(li);});
+      keys.push("(possible answers) "+ex.items.map(function(q,i){return (i+1)+" "+q.a;}).join(" "));
+    }
+
+    else if(ex.type==="cloze"){
+      var gaps=[],m=0;
+      box.innerHTML=esc(ex.text).replace(/\[\[([^\]]+)\]\]/g,function(_,inner){
+        var parts=inner.split("|"),right=parts[0];m++;gaps.push(right);
+        var opts=parts.slice();var rot=m%parts.length;opts=opts.slice(rot).concat(opts.slice(0,rot));
+        return '<select class="gap" aria-label="Gap '+m+'"><option value="">('+m+') …</option>'+opts.map(function(o){return "<option>"+esc(o)+"</option>";}).join("")+'</select>';});
+      check.onclick=function(){var ok=0;
+        box.querySelectorAll("select").forEach(function(s,i){s.classList.remove("right","wrong");if(s.value===gaps[i]){ok++;s.classList.add("right");}else{s.classList.add("wrong");}});
+        score.textContent="Score: "+ok+" / "+gaps.length+(ok<gaps.length?" · Red gaps are wrong or empty.":" · Well done!");};
+      reset.onclick=function(){box.querySelectorAll("select").forEach(function(s){s.value="";s.classList.remove("right","wrong");});score.textContent="";};
+      keys.push(gaps.map(function(g,i){return (i+1)+" "+g;}).join(" · "));
+    }
+  });
+
+  var kb=$("keys");
+  DATA.forEach(function(ex,k){var p=document.createElement("p");p.textContent="Exercise "+(k+1)+": "+keys[k];kb.appendChild(p);});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The verb be: am, is, are (A1) · The English Zone</title>
+<meta name="description" content="Learn the verb be in the present: positive, negative, questions and short answers. Explanations in Spanish and self-correcting exercises. Level A1.">
+<style>
+  :root{
+    --ink:#1f2933; --muted:#52606d; --line:#d9e2ec; --bg:#f7f9fb; --card:#fff;
+    --brand:#1d4e89; --brand-soft:#e3edf8; --ed:#c2410c; --ed-soft:#fff1e8;
+    --ing:#047857; --ing-soft:#e6f6ef; --ok:#047857; --ko:#b91c1c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+  main{max-width:820px;margin:0 auto;padding:20px 16px 48px}
+  header.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;
+             border-bottom:2px solid var(--brand);padding-bottom:10px;margin-bottom:18px}
+  .brand{font-weight:700;color:var(--brand);letter-spacing:.3px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap}
+  .tag{font-size:13px;background:var(--brand-soft);color:var(--brand);border-radius:99px;padding:2px 10px;font-weight:600}
+  h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .1em}
+  .lead{color:var(--muted);margin:0 0 18px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+  h2{font-size:1.3rem;margin:0 0 10px;color:var(--brand)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:640px){.two{grid-template-columns:1fr} h1{font-size:1.6rem}}
+  .box{border-radius:12px;padding:14px}
+  .box.ed{background:var(--ed-soft);border-left:5px solid var(--ed)}
+  .box.ing{background:var(--ing-soft);border-left:5px solid var(--ing)}
+  .box h3{margin:0 0 6px;font-size:1.05rem}
+  .ed-t{color:var(--ed);font-weight:700} .ing-t{color:var(--ing);font-weight:700}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:.97rem}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  th{background:var(--bg);font-size:.85rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+  .tip{background:#fffbea;border:1px solid #f5d76e;border-radius:10px;padding:12px 14px;margin-top:12px}
+  .es{font-style:italic;color:var(--muted)}
+  figure{margin:0 0 6px}
+  figure svg{width:100%;height:auto;display:block;border-radius:12px;background:#eef4fb}
+  figcaption{font-size:.9rem;color:var(--muted);margin-top:6px;text-align:center}
+  ol.q{padding-left:1.3em;margin:0}
+  ol.q li{margin:0 0 14px}
+  .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .opts button{font:inherit;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);
+               background:#fff;cursor:pointer;min-height:40px}
+  .opts button:hover{border-color:var(--brand)}
+  .opts button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft)}
+  .opts button.right{border-color:var(--ok);background:var(--ing-soft)}
+  .opts button.wrong{border-color:var(--ko);background:#fdecec}
+  input.gap{font:inherit;width:9.5em;max-width:100%;padding:4px 8px;border:1.5px solid var(--line);border-radius:8px}
+  input.gap.right{border-color:var(--ok);background:var(--ing-soft)}
+  input.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .fb{display:block;font-size:.92rem;margin-top:4px}
+  .fb.right{color:var(--ok)} .fb.wrong{color:var(--ko)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--brand);color:#fff}
+  .btn.ghost{background:var(--brand-soft);color:var(--brand)}
+  .score{font-weight:700;margin-top:10px}
+  .hint{font-size:.9rem;color:var(--muted)}
+  footer{font-size:.85rem;color:var(--muted);text-align:center;margin-top:24px}
+  .next{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .next a{font-weight:600;color:var(--brand)}
+  .next a.btn{color:#fff;text-decoration:none}
+  .part{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+  .part span{background:var(--brand);color:#fff;font-weight:700;border-radius:10px;padding:6px 14px;letter-spacing:.5px}
+  .part p{margin:0;color:var(--muted)}
+  .icon{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:99px;width:36px;height:36px;
+        cursor:pointer;margin-left:6px;vertical-align:middle;line-height:1}
+  .icon:hover{border-color:var(--brand)}
+  .model{display:none;background:var(--brand-soft);border-radius:10px;padding:10px 12px;margin-top:8px}
+  .model.show{display:block}
+  .tf button{min-width:110px}
+  select.gap{font:inherit;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+  select.gap.right{border-color:var(--ok);background:var(--ing-soft)} select.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .text{line-height:2.3}
+  .key{display:none}
+  @media print{
+    body{background:#fff;font-size:12pt}
+    section{border:0;padding:0 0 10px;break-inside:avoid}
+    .actions,.fb,.hint.screen,header.top .tags{display:none}
+    .opts button{border:1px solid #999}
+    .key{display:block;break-before:page}
+  }
+
+  .part{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+  .part span{background:var(--brand);color:#fff;font-weight:700;border-radius:10px;padding:6px 14px;letter-spacing:.5px}
+  .part p{margin:0;color:var(--muted)}
+  .icon{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:99px;width:36px;height:36px;
+        cursor:pointer;margin-left:6px;vertical-align:middle;line-height:1}
+  .icon:hover{border-color:var(--brand)}
+  .model{display:none;background:var(--brand-soft);border-radius:10px;padding:10px 12px;margin-top:8px}
+  .model.show{display:block}
+  .tf button{min-width:110px}
+  select.gap{font:inherit;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+  select.gap.right{border-color:var(--ok);background:var(--ing-soft)} select.gap.wrong{border-color:var(--ko);background:#fdecec}
+  .text{line-height:2.3}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .chips button{font:inherit;padding:4px 12px;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;min-height:38px}
+  .chips button:disabled{opacity:.35;cursor:default}
+  .built{min-height:42px;border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;margin-top:6px;background:#fff}
+  .built:empty::before{content:"Your sentence…";color:var(--muted)}
+  .built{margin-top:0}
+  .built.right{border-style:solid;border-color:var(--ok);background:var(--ing-soft)}
+  .built.wrong{border-style:solid;border-color:var(--ko);background:#fdecec}
+  .small{font-size:.9rem}
+  .box.neutral{background:var(--brand-soft);border-left:5px solid var(--brand)}
+  .hl{color:var(--brand);font-weight:700}
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+  <span class="brand">The English Zone</span>
+  <span class="tags"><span class="tag">Grammar</span><span class="tag">A1</span><span class="tag">52 min</span></span>
+</header>
+
+<h1>The verb <i>be</i>: am, is, are</h1>
+<p class="lead" lang="es">Aprende el verbo <b>be</b> en presente: afirmativa, negativa, preguntas y respuestas cortas.</p>
+
+<div class="part"><span>PART 1 · THEORY</span><p lang="es">Lee y entiende la regla</p></div>
+<!-- Hueco para la viñeta: <section><figure>…</figure></section> -->
+
+<section aria-labelledby="t1" lang="es">
+  <h2 id="t1">La idea clave</h2>
+  <div class="two">
+    <div class="box neutral">
+      <h3>Be = ser y estar</h3>
+      <p>En inglés un solo verbo, <b>be</b>, equivale a <b>ser</b> y a <b>estar</b>.</p>
+      <p lang="en"><b>I'm a teacher.</b> <span class="es" lang="es">Soy profesor.</span><br>
+      <b>I'm tired.</b> <span class="es" lang="es">Estoy cansado.</span></p>
+    </div>
+    <div class="box neutral">
+      <h3>Tres formas: am, is, are</h3>
+      <p><b>I</b> → am · <b>he / she / it</b> → is · <b>you / we / they</b> → are</p>
+      <p>En la conversación casi siempre usamos la forma corta: <span lang="en"><b>I'm, he's, they're</b></span>.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t2" lang="es">
+  <h2 id="t2">Las formas</h2>
+  <table>
+    <thead><tr><th>Sujeto</th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr></thead>
+    <tbody lang="en">
+      <tr><td>I</td><td>I am · I'm</td><td>I'm not</td><td>Am I…?</td></tr>
+      <tr><td>you</td><td>you are · you're</td><td>you aren't</td><td>Are you…?</td></tr>
+      <tr><td>he / she / it</td><td>he is · he's</td><td>he isn't</td><td>Is he…?</td></tr>
+      <tr><td>we</td><td>we are · we're</td><td>we aren't</td><td>Are we…?</td></tr>
+      <tr><td>they</td><td>they are · they're</td><td>they aren't</td><td>Are they…?</td></tr>
+    </tbody>
+  </table>
+  <p>La <b>negativa</b> se forma con <b>not</b> después del verbo: <span lang="en">is not → <b>isn't</b>, are not → <b>aren't</b></span>. Con <i>I</i> solo existe <span lang="en"><b>I'm not</b></span>.</p>
+  <p>En las <b>preguntas</b> el verbo va delante del sujeto: <span lang="en">She is Spanish. → <b>Is she</b> Spanish?</span></p>
+  <table>
+    <thead><tr><th>Respuestas cortas</th><th>Sí</th><th>No</th></tr></thead>
+    <tbody lang="en">
+      <tr><td>Are you hungry?</td><td>Yes, I am.</td><td>No, I'm not.</td></tr>
+      <tr><td>Is he at home?</td><td>Yes, he is.</td><td>No, he isn't.</td></tr>
+      <tr><td>Are they friends?</td><td>Yes, they are.</td><td>No, they aren't.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section aria-labelledby="t3" lang="es">
+  <h2 id="t3">Cuándo usamos <i>be</i></h2>
+  <ul>
+    <li>Nombre y nacionalidad: <span lang="en"><b>I'm Lucía. I'm from Spain.</b></span></li>
+    <li>Edad: <span lang="en"><b>He's twelve.</b></span> <span class="es">(tiene doce años)</span></li>
+    <li>Profesión: <span lang="en"><b>She's a nurse.</b></span></li>
+    <li>Estados y sentimientos: <span lang="en"><b>We're happy. They're cold.</b></span></li>
+    <li>Lugar: <span lang="en"><b>The keys are on the table.</b></span></li>
+  </ul>
+  <div class="tip">
+    <b>Errores típicos de hispanohablantes</b><br>
+    ✗ <span lang="en"><s>I have 15 years.</s></span> → ✓ <span lang="en"><b>I'm 15.</b></span> (la edad va con <i>be</i>)<br>
+    ✗ <span lang="en"><s>Is cold today.</s></span> → ✓ <span lang="en"><b>It's cold today.</b></span> (en inglés siempre hay sujeto)<br>
+    ✗ <span lang="en"><s>Yes, I'm.</s></span> → ✓ <span lang="en"><b>Yes, I am.</b></span> (no hay forma corta al final de la respuesta)
+  </div>
+</section>
+
+
+<div class="part"><span>PART 2 · PRACTICE</span><p lang="es">Comprueba lo que has aprendido</p></div>
+
+<section aria-labelledby="e1">
+  <h2 id="e1">Exercise 1 · Positive: am, is or are?</h2>
+  <p class="hint screen" lang="es">Pulsa una opción en cada frase. Después, pulsa <b>Check answers</b>.</p>
+  <ol class="q" id="ex1"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check1">Check answers</button><button class="btn ghost" type="button" id="reset1">Try again</button></div><p class="score" id="score1" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e2">
+  <h2 id="e2">Exercise 2 · Make the sentences negative</h2>
+  <p class="hint screen" lang="es">Escribe la forma negativa corta del verbo <i>be</i> (por ejemplo, <i>isn't</i>).</p>
+  <ol class="q" id="ex2"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check2">Check answers</button><button class="btn ghost" type="button" id="reset2">Try again</button></div><p class="score" id="score2" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e3">
+  <h2 id="e3">Exercise 3 · Questions and short answers</h2>
+  <p class="hint screen" lang="es">Pulsa una opción en cada frase. Después, pulsa <b>Check answers</b>.</p>
+  <ol class="q" id="ex3"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check3">Check answers</button><button class="btn ghost" type="button" id="reset3">Try again</button></div><p class="score" id="score3" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e4">
+  <h2 id="e4">Exercise 4 · Put the words in order</h2>
+  <p class="hint screen" lang="es">Pulsa las palabras en el orden correcto para formar la frase. Pulsa <b>Undo</b> para borrar la última.</p>
+  <ol class="q" id="ex4"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check4">Check answers</button><button class="btn ghost" type="button" id="reset4">Try again</button></div><p class="score" id="score4" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e5">
+  <h2 id="e5">Exercise 5 · Speak about you</h2>
+  <p class="hint" lang="es">Contesta en voz alta o con un compañero. Pulsa 🔊 para escuchar la pregunta y <b>?</b> para ver una posible respuesta.</p>
+  <ol class="q" id="ex5"></ol>
+  <span id="check5" hidden></span><span id="reset5" hidden></span><span id="score5" hidden></span>
+</section>
+
+<section aria-labelledby="e6">
+  <h2 id="e6">Exercise 6 · Correct or wrong?</h2>
+  <p class="hint screen" lang="es">Decide si cada frase es correcta. Al comprobar, verás la corrección.</p>
+  <ol class="q" id="ex6"></ol>
+  <div class="actions"><button class="btn primary" type="button" id="check6">Check answers</button><button class="btn ghost" type="button" id="reset6">Try again</button></div><p class="score" id="score6" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="e7">
+  <h2 id="e7">Exercise 7 · My new class</h2>
+  <p class="hint screen" lang="es">Lee el texto y elige la opción correcta en cada hueco.</p>
+  <p class="text" id="ex7"></p>
+  <div class="actions"><button class="btn primary" type="button" id="check7">Check answers</button><button class="btn ghost" type="button" id="reset7">Try again</button><button class="btn ghost" type="button" onclick="window.print()">Print worksheet</button></div><p class="score" id="score7" aria-live="polite"></p>
+</section>
+
+<section class="key" aria-hidden="true">
+  <h2>Answer key</h2>
+  <div id="keys"></div>
+</section>
+
+<footer>The English Zone · Grammar · A1</footer>
+</main>
+
+<script>
+(function(){
+  var DATA = [{"type": "choose", "title": "Positive: am, is or are?", "items": [{"s": "I ___ from Valencia.", "o": ["am", "is", "are"], "a": 0, "e": "I → am."}, {"s": "My brother ___ a doctor.", "o": ["am", "is", "are"], "a": 1, "e": "My brother = he → is."}, {"s": "We ___ in the same class.", "o": ["am", "is", "are"], "a": 2, "e": "We → are."}, {"s": "It ___ very hot today.", "o": ["am", "is", "are"], "a": 1, "e": "It → is."}, {"s": "You ___ my best friend.", "o": ["am", "is", "are"], "a": 2, "e": "You → are."}, {"s": "The children ___ in the garden.", "o": ["am", "is", "are"], "a": 2, "e": "The children = they → are."}, {"s": "Maria ___ twenty years old.", "o": ["am", "is", "are"], "a": 1, "e": "Maria = she → is. Age goes with be."}, {"s": "My keys ___ on the table.", "o": ["am", "is", "are"], "a": 2, "e": "My keys = they → are."}, {"s": "The museum ___ open on Sundays.", "o": ["am", "is", "are"], "a": 1, "e": "The museum = it → is."}, {"s": "Tom and I ___ hungry.", "o": ["am", "is", "are"], "a": 2, "e": "Tom and I = we → are."}]}, {"type": "gap", "title": "Make the sentences negative", "hint": "Escribe la forma negativa corta del verbo <i>be</i> (por ejemplo, <i>isn't</i>).", "items": [{"b": "", "a": ["I'm not", "I am not"], "after": " tired. I'm OK.", "v": "I / be", "e": "I → I'm not."}, {"b": "She ", "a": ["isn't", "is not"], "after": " at home. She's at work.", "v": "be", "e": "She → isn't."}, {"b": "They ", "a": ["aren't", "are not"], "after": " from Italy. They're from Greece.", "v": "be", "e": "They → aren't."}, {"b": "It ", "a": ["isn't", "is not"], "after": " cold today.", "v": "be", "e": "It → isn't."}, {"b": "We ", "a": ["aren't", "are not"], "after": " late. We're early!", "v": "be", "e": "We → aren't."}, {"b": "You ", "a": ["aren't", "are not"], "after": " in my group.", "v": "be", "e": "You → aren't."}, {"b": "My phone ", "a": ["isn't", "is not"], "after": " new.", "v": "be", "e": "My phone = it → isn't."}, {"b": "The shops ", "a": ["aren't", "are not"], "after": " open today.", "v": "be", "e": "The shops = they → aren't."}, {"b": "Mr Brown ", "a": ["isn't", "is not"], "after": " a teacher. He's a doctor.", "v": "be", "e": "Mr Brown = he → isn't."}, {"b": "My parents ", "a": ["aren't", "are not"], "after": " English.", "v": "be", "e": "My parents = they → aren't."}]}, {"type": "choose", "title": "Questions and short answers", "items": [{"s": "___ you a student?", "o": ["Am", "Is", "Are"], "a": 2, "e": "you → Are you…?"}, {"s": "___ your sister at school?", "o": ["Am", "Is", "Are"], "a": 1, "e": "your sister = she → Is she…?"}, {"s": "___ I late?", "o": ["Am", "Is", "Are"], "a": 0, "e": "I → Am I…?"}, {"s": "___ your friends from London?", "o": ["Am", "Is", "Are"], "a": 2, "e": "your friends = they → Are they…?"}, {"s": "Is he your brother? — Yes, he ___.", "o": ["is", "'s", "are"], "a": 0, "e": "No short form at the end: Yes, he is."}, {"s": "Are you tired? — No, I ___.", "o": ["'m not", "aren't", "isn't"], "a": 0, "e": "I → I'm not."}, {"s": "Are they at home? — Yes, they ___.", "o": ["are", "is", "'re"], "a": 0, "e": "Yes, they are."}, {"s": "Is it expensive? — No, it ___.", "o": ["isn't", "aren't", "not"], "a": 0, "e": "It → isn't."}, {"s": "___ the film good?", "o": ["Am", "Is", "Are"], "a": 1, "e": "the film = it → Is it…?"}, {"s": "Are we in room 5? — Yes, we ___.", "o": ["are", "is", "am"], "a": 0, "e": "Yes, we are."}]}, {"type": "order", "title": "Put the words in order", "items": [{"w": ["Are", "you", "from", "Madrid?"]}, {"w": ["Is", "your", "teacher", "nice?"]}, {"w": ["I'm", "not", "very", "hungry."]}, {"w": ["My", "sister", "is", "a", "nurse."]}, {"w": ["Where", "are", "my", "keys?"]}, {"w": ["They", "aren't", "at", "home."]}, {"w": ["Is", "it", "cold", "outside?"]}, {"w": ["How", "old", "is", "your", "brother?"]}, {"w": ["We're", "in", "the", "same", "class."]}, {"w": ["Are", "the", "shops", "open", "today?"]}]}, {"type": "speak", "title": "Speak about you", "items": [{"q": "What's your name and where are you from?", "a": "I'm Pablo. I'm from Seville, in Spain."}, {"q": "How old are you?", "a": "I'm fourteen years old."}, {"q": "Who is your best friend?", "a": "My best friend is Sara. She's very funny.", "t": "funny = divertido/a"}, {"q": "Are you a morning person or a night person?", "a": "I'm a night person. I'm always tired in the morning!", "t": "a night person = alguien a quien le gusta trasnochar"}, {"q": "What is your favourite place in your town?", "a": "The park near my house. It's quiet and green.", "t": "quiet = tranquilo"}]}, {"type": "tf", "title": "Correct or wrong?", "items": [{"s": "I have 12 years.", "ok": false, "fix": "I'm 12."}, {"s": "She is from Mexico.", "ok": true}, {"s": "They is my cousins.", "ok": false, "fix": "They are my cousins."}, {"s": "Is cold in here.", "ok": false, "fix": "It's cold in here."}, {"s": "We aren't at school today.", "ok": true}, {"s": "Are you hungry? — Yes, I'm.", "ok": false, "fix": "Yes, I am."}, {"s": "My father is a taxi driver.", "ok": true}, {"s": "I amn't ready.", "ok": false, "fix": "I'm not ready."}, {"s": "Is your house big?", "ok": true}, {"s": "You is very kind.", "ok": false, "fix": "You are very kind."}]}, {"type": "cloze", "title": "My new class", "text": "Hi! My name [[is|am|are]] Leo and I [[am|is|are]] eleven years old. This [[is|am|are]] my new school. My teacher's name is Ms Hall. She [[is|am|are]] very nice, but she [[isn't|aren't|am not]] English, she's Irish. My classmates [[are|is|am]] friendly. Two of them [[are|is|am]] from Brazil. The classroom [[is|are|am]] big, but it [[isn't|aren't|am not]] very warm. [[Are|Is|Am]] you at a new school too?"}];
+  function $(id){return document.getElementById(id);}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function norm(t){return String(t).toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();}
+  function setFb(el,ok,msg){el.className="fb "+(ok?"right":"wrong");el.textContent=(ok?"✓ ":"✗ ")+msg;}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function speak(text){
+    if(!("speechSynthesis" in window)){alert("Your browser cannot read text aloud.");return;}
+    speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang="en-GB";u.rate=0.9;
+    var vs=speechSynthesis.getVoices(),v=vs.filter(function(x){return /^en(-|_)GB/i.test(x.lang);})[0]||vs.filter(function(x){return /^en/i.test(x.lang);})[0];
+    if(v)u.voice=v;speechSynthesis.speak(u);
+  }
+  if("speechSynthesis" in window){speechSynthesis.getVoices();}
+  var keys=[];
+
+  DATA.forEach(function(ex,k){
+    var n=k+1, box=$("ex"+n), score=$("score"+n);
+    var check=$("check"+n), reset=$("reset"+n);
+
+    if(ex.type==="choose"||ex.type==="tf"){
+      var chosen=[];
+      ex.items.forEach(function(q,i){
+        var li=document.createElement("li");
+        var text=ex.type==="tf"?"<b>"+esc(q.s)+"</b>":esc(q.s).replace("___","<b>_____</b>");
+        var opts=ex.type==="tf"?["✓ Correct","✗ Wrong"]:q.o;
+        li.innerHTML=text+'<div class="opts'+(ex.type==="tf"?" tf":"")+'" role="group" aria-label="Options for sentence '+(i+1)+'"></div><span class="fb" aria-live="polite"></span>';
+        var ob=li.querySelector(".opts");
+        opts.forEach(function(lab,j){
+          var b=document.createElement("button");b.type="button";b.textContent=lab;b.setAttribute("aria-pressed","false");
+          b.onclick=function(){chosen[i]=j;ob.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");x.classList.remove("right","wrong");});b.setAttribute("aria-pressed","true");li.querySelector(".fb").textContent="";};
+          ob.appendChild(b);
+        });
+        box.appendChild(li);
+      });
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],btn=li.querySelectorAll(".opts button"),fb=li.querySelector(".fb");
+          btn.forEach(function(x){x.classList.remove("right","wrong");});
+          if(chosen[i]===undefined){setFb(fb,false,"Choose an answer.");return;}
+          var right=ex.type==="tf"?(q.ok?0:1):q.a;
+          var msg=ex.type==="tf"?(q.ok?"The sentence is correct.":"Correct version: "+q.fix):(chosen[i]===right?"Correct. ":"Answer: "+q.o[q.a]+". ")+(q.e||"");
+          if(chosen[i]===right){ok++;btn[chosen[i]].classList.add("right");setFb(fb,true,msg.replace(/^Correct\. /,""));}
+          else{btn[chosen[i]].classList.add("wrong");setFb(fb,false,msg);}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){chosen=[];box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");x.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+(ex.type==="tf"?(q.ok?"correct":"wrong → "+q.fix):q.o[q.a]);}).join(" · "));
+    }
+
+    else if(ex.type==="gap"){
+      ex.items.forEach(function(q,i){var li=document.createElement("li");
+        var w=Math.max(6,Math.max.apply(null,q.a.map(function(x){return x.length;}))*0.75+2);
+        li.innerHTML=esc(q.b)+'<input class="gap" style="width:'+w+'em" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Sentence '+(i+1)+'">'+(q.v?' <span class="hint">('+esc(q.v)+')</span>':'')+esc(q.after||"")+'<span class="fb" aria-live="polite"></span>';
+        box.appendChild(li);});
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],inp=li.querySelector("input"),fb=li.querySelector(".fb"),v=norm(inp.value);
+          inp.classList.remove("right","wrong");
+          if(!v){setFb(fb,false,"Write an answer.");return;}
+          if(q.a.map(norm).indexOf(v)>-1){ok++;inp.classList.add("right");setFb(fb,true,"Correct. "+(q.e||""));}
+          else{inp.classList.add("wrong");setFb(fb,false,"Answer: "+q.a[0]+". "+(q.e||""));}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){box.querySelectorAll("input").forEach(function(x){x.value="";x.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+q.a[0];}).join(" · "));
+    }
+
+    else if(ex.type==="order"){
+      var built=[];
+      ex.items.forEach(function(q,i){var li=document.createElement("li");built[i]=[];
+        li.innerHTML='<div class="built" aria-live="polite"></div><div class="chips"></div><div style="margin-top:6px"><button class="icon" style="width:auto;padding:0 12px;margin:0" type="button">Undo</button></div><span class="fb" aria-live="polite"></span>';
+        var chips=li.querySelector(".chips"),out=li.querySelector(".built");
+        var words=shuffle(q.w);
+        if(words.join(" ")===q.w.join(" "))words=shuffle(q.w);
+        words.forEach(function(wd){var b=document.createElement("button");b.type="button";b.textContent=wd;
+          b.onclick=function(){built[i].push(b);b.disabled=true;out.textContent=built[i].map(function(x){return x.textContent;}).join(" ");out.classList.remove("right","wrong");};
+          chips.appendChild(b);});
+        li.querySelector("div button.icon").onclick=function(){var b=built[i].pop();if(b)b.disabled=false;out.textContent=built[i].map(function(x){return x.textContent;}).join(" ");out.classList.remove("right","wrong");li.querySelector(".fb").textContent="";};
+        box.appendChild(li);});
+      check.onclick=function(){var ok=0;
+        ex.items.forEach(function(q,i){var li=box.children[i],out=li.querySelector(".built"),fb=li.querySelector(".fb");
+          var v=norm(built[i].map(function(x){return x.textContent;}).join(" "));
+          var answers=[q.w.join(" ")].concat(q.alt||[]).map(norm);
+          out.classList.remove("right","wrong");
+          if(!v){setFb(fb,false,"Build the sentence.");return;}
+          if(answers.indexOf(v)>-1){ok++;out.classList.add("right");setFb(fb,true,"Correct.");}
+          else{out.classList.add("wrong");setFb(fb,false,"Answer: "+q.w.join(" ")+(q.end||""));}});
+        score.textContent="Score: "+ok+" / "+ex.items.length;};
+      reset.onclick=function(){ex.items.forEach(function(q,i){built[i]=[];});box.querySelectorAll(".chips button").forEach(function(b){b.disabled=false;});box.querySelectorAll(".built").forEach(function(o){o.textContent="";o.classList.remove("right","wrong");});box.querySelectorAll(".fb").forEach(function(f){f.textContent="";});score.textContent="";};
+      keys.push(ex.items.map(function(q,i){return (i+1)+" "+q.w.join(" ")+(q.end||"");}).join(" · "));
+    }
+
+    else if(ex.type==="speak"){
+      ex.items.forEach(function(q,i){var li=document.createElement("li"),id="m"+n+"_"+i;
+        li.innerHTML=esc(q.q)+' <button class="icon" type="button" data-say="q" aria-label="Listen to the question">🔊</button>'+
+          '<button class="icon" type="button" data-show aria-expanded="false" aria-controls="'+id+'" aria-label="Show a possible answer">?</button>'+
+          '<div class="model" id="'+id+'"><b>Possible answer:</b> '+esc(q.a)+' <button class="icon" type="button" data-say="a" aria-label="Listen to the possible answer">🔊</button>'+
+          (q.t?'<div class="hint" style="margin-top:6px"><b>Useful language:</b> '+esc(q.t)+'</div>':'')+'</div>';
+        li.querySelector('[data-say="q"]').onclick=function(){speak(q.q);};
+        li.querySelector('[data-say="a"]').onclick=function(){speak(q.a);};
+        var sb=li.querySelector("[data-show]");sb.onclick=function(){var open=$(id).classList.toggle("show");sb.setAttribute("aria-expanded",open);};
+        box.appendChild(li);});
+      keys.push("(possible answers) "+ex.items.map(function(q,i){return (i+1)+" "+q.a;}).join(" "));
+    }
+
+    else if(ex.type==="cloze"){
+      var gaps=[],m=0;
+      box.innerHTML=esc(ex.text).replace(/\[\[([^\]]+)\]\]/g,function(_,inner){
+        var parts=inner.split("|"),right=parts[0];m++;gaps.push(right);
+        var opts=parts.slice();var rot=m%parts.length;opts=opts.slice(rot).concat(opts.slice(0,rot));
+        return '<select class="gap" aria-label="Gap '+m+'"><option value="">('+m+') …</option>'+opts.map(function(o){return "<option>"+esc(o)+"</option>";}).join("")+'</select>';});
+      check.onclick=function(){var ok=0;
+        box.querySelectorAll("select").forEach(function(s,i){s.classList.remove("right","wrong");if(s.value===gaps[i]){ok++;s.classList.add("right");}else{s.classList.add("wrong");}});
+        score.textContent="Score: "+ok+" / "+gaps.length+(ok<gaps.length?" · Red gaps are wrong or empty.":" · Well done!");};
+      reset.onclick=function(){box.querySelectorAll("select").forEach(function(s){s.value="";s.classList.remove("right","wrong");});score.textContent="";};
+      keys.push(gaps.map(function(g,i){return (i+1)+" "+g;}).join(" · "));
+    }
+  });
+
+  var kb=$("keys");
+  DATA.forEach(function(ex,k){var p=document.createElement("p");p.textContent="Exercise "+(k+1)+": "+keys[k];kb.appendChild(p);});
+})();
+</script>
+</body>
+</html>
